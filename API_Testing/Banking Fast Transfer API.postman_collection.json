@@ -1,0 +1,769 @@
+{
+	"info": {
+		"_postman_id": "13e52a30-230a-4152-9550-9c135aa8df28",
+		"name": "Banking Fast Transfer API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "60282837",
+		"_collection_link": "https://huyentest2297-988803.postman.co/workspace/Huyen2's-Workspace~c0a4e4d7-6a96-4e90-8f5c-c776f037256d/collection/60282837-13e52a30-230a-4152-9550-9c135aa8df28?action=share&source=collection_link&creator=60282837"
+	},
+	"item": [
+		{
+			"name": "Đăng nhập lấy Token",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"19035678901234\",\n    \"password\": \"Password@123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/api/v1/auth/login",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "api/v1/auth/login",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"username\": \"19035678901234\",\n    \"password\": \"Password@123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/auth/login",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"auth",
+								"login"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Fri, 27 Nov 2026 16:02:12 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"name": "Content-Type",
+							"description": "",
+							"type": "text"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "x-srv-trace",
+							"value": "v=1;t=d63991669ed15124"
+						},
+						{
+							"key": "x-srv-span",
+							"value": "v=1;s=5742311df6ce99aa"
+						},
+						{
+							"key": "access-control-allow-origin",
+							"value": "*"
+						},
+						{
+							"key": "x-ratelimit-limit",
+							"value": "120"
+						},
+						{
+							"key": "x-ratelimit-remaining",
+							"value": "118"
+						},
+						{
+							"key": "x-ratelimit-reset",
+							"value": "1795795362"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"50-6nB7km9vnasG0VzTF+0ofULEpyk\""
+						},
+						{
+							"key": "vary",
+							"value": "Accept-Encoding"
+						},
+						{
+							"key": "set-cookie",
+							"value": "__cf_bm=v1qZi3Y_7EFN0D7xlS60M_zhBvCzYEBkVc6z3gGJxmc-1795795332.1441472-1.0.1.1-v7VbZ7NW5ymzfcwBxj7JdmLEvGGjpPqv9bP0QRQAP1_VdGK46fs1BEJGHa_s02Olyu.Nn6mv73UXmBy_XsdNQgGGf9J5v6.mnYKd_VrIhsClLsW.mqDJpBVwm7_EAXpB; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pstmn.io; Expires=Fri, 27 Nov 2026 16:32:12 GMT"
+						},
+						{
+							"key": "cf-cache-status",
+							"value": "DYNAMIC"
+						},
+						{
+							"key": "Content-Encoding",
+							"value": "gzip"
+						},
+						{
+							"key": "Server",
+							"value": "cloudflare"
+						},
+						{
+							"key": "CF-RAY",
+							"value": "a6125b19e8967aa1-HKG"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": \"SUCCESS\",\n    \"access_token\": \"mock_token_12345\",\n    \"customer_id\": \"CIF_001\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Truy vấn tên người thụ hưởng 24/7",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{url}}/api/v1/beneficiaries/napas-247?bankCode=VCB&accountNo=9876543210",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"beneficiaries",
+						"napas-247"
+					],
+					"query": [
+						{
+							"key": "bankCode",
+							"value": "VCB"
+						},
+						{
+							"key": "accountNo",
+							"value": "9876543210"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "api/v1/beneficiaries/napas-247?bankCode=TCB&accountNo=19039876543210",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/api/v1/beneficiaries/napas-247?bankCode=VCB&accountNo=9876543210",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"beneficiaries",
+								"napas-247"
+							],
+							"query": [
+								{
+									"key": "bankCode",
+									"value": "VCB"
+								},
+								{
+									"key": "accountNo",
+									"value": "9876543210"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Fri, 27 Nov 2026 17:28:36 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "x-srv-trace",
+							"value": "v=1;t=9b66907731e7dfeb"
+						},
+						{
+							"key": "x-srv-span",
+							"value": "v=1;s=eaf713e5eeb43f11"
+						},
+						{
+							"key": "access-control-allow-origin",
+							"value": "*"
+						},
+						{
+							"key": "x-ratelimit-limit",
+							"value": "120"
+						},
+						{
+							"key": "x-ratelimit-remaining",
+							"value": "116"
+						},
+						{
+							"key": "x-ratelimit-reset",
+							"value": "1795799767"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"f3-HBiIyJWUHUWX/oPT7Emp7x0Nxms\""
+						},
+						{
+							"key": "vary",
+							"value": "Accept-Encoding"
+						},
+						{
+							"key": "cf-cache-status",
+							"value": "DYNAMIC"
+						},
+						{
+							"key": "Server",
+							"value": "cloudflare"
+						},
+						{
+							"key": "set-cookie",
+							"value": "__cf_bm=_YIyVVveSdYEMAHsER.YdGTM2_VSX0nVoThK1A9YyDc-1795800515.5898304-1.0.1.1-_YsaeYoUjBuAPlB4k_mBvlJmVYpN4yrogdH4XbCrOjs2gZJGh7K_AjFQMHLpKbt38zQ_DRf_leTYT4xpwnVOZO3kcz5885otikqfWzOZLkI4xurrXMqX5RtPaPtFQ7tk; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pstmn.io; Expires=Fri, 27 Nov 2026 17:58:36 GMT"
+						},
+						{
+							"key": "Content-Encoding",
+							"value": "gzip"
+						},
+						{
+							"key": "CF-RAY",
+							"value": "a612d9a66a940489-HKG"
+						}
+					],
+					"cookie": [
+						{
+							"expires": "Invalid Date",
+							"domain": "",
+							"path": ""
+						}
+					],
+					"body": "{\n    \"bank_code\": \"VCB\",\n    \"account_number\": \"9876543210\",\n    \"beneficiary_name\": \"Nguyen Van An\",\n    \"status\": \"ACTIVE\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Truy vấn số dư",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "Bearer mock_token_12345",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "{{url}}/api/v1/accounts/19035678901234/balance",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"accounts",
+						"19035678901234",
+						"balance"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "api/v1/accounts/19034567890011/balance",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/accounts/19034567890011/balance",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"accounts",
+								"19034567890011",
+								"balance"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Fri, 27 Nov 2026 17:05:16 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "x-srv-trace",
+							"value": "v=1;t=90b2d162142f2ac0"
+						},
+						{
+							"key": "x-srv-span",
+							"value": "v=1;s=917acd328afbc998"
+						},
+						{
+							"key": "access-control-allow-origin",
+							"value": "*"
+						},
+						{
+							"key": "x-ratelimit-limit",
+							"value": "120"
+						},
+						{
+							"key": "x-ratelimit-remaining",
+							"value": "119"
+						},
+						{
+							"key": "x-ratelimit-reset",
+							"value": "1795799176"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"f3-HBiIyJWUHUWX/oPT7Emp7x0Nxms\""
+						},
+						{
+							"key": "vary",
+							"value": "Accept-Encoding"
+						},
+						{
+							"key": "set-cookie",
+							"value": "__cf_bm=QkEd23eCiCItuZnnp6jccwWflpYKHG1Rfw7Qe.GfSSs-1795799115.6879048-1.0.1.1-wYjz.CEAy7nSLLIJWdOliIWYo1KGWIJF7LqE6R.S33zXRdfLiLKzj9fll1w25XOzoklyPtcVMiXFDJcDAiGIYNgFcPLYe8ySsek6rFCD3SIPfehC8h48hEeF9PPJ3lbi; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pstmn.io; Expires=Fri, 27 Nov 2026 17:35:16 GMT"
+						},
+						{
+							"key": "cf-cache-status",
+							"value": "DYNAMIC"
+						},
+						{
+							"key": "Content-Encoding",
+							"value": "gzip"
+						},
+						{
+							"key": "Server",
+							"value": "cloudflare"
+						},
+						{
+							"key": "CF-RAY",
+							"value": "a612b7790818cf3c-HKG"
+						}
+					],
+					"cookie": [
+						{
+							"expires": "Invalid Date",
+							"domain": "",
+							"path": ""
+						}
+					],
+					"body": "{\n    \"account_number\": \"19035678901234\",\n    \"balance\": 20000000,\n    \"currency\": \"VND\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Thực hiện lệnh chuyển tiền",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fromAccount\": \"19035678901234\",\n    \"toAccount\": \"9876543210\",\n    \"bankCode\": \"VCB\",\n    \"amount\": 500000,\n    \"content\": \"Do Thi Thanh Huyen chuyen khoan 500k\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/api/v1/transfers/napas-247",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"transfers",
+						"napas-247"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "api/v1/transfers/napas-247",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"fromAccount\": \"19035678901234\",\n    \"toAccount\": \"9876543210\",\n    \"bankCode\": \"VCB\",\n    \"amount\": 500000,\n    \"content\": \"Do Thi Thanh Huyen chuyen khoan 500k\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/transfers/napas-247",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"transfers",
+								"napas-247"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Fri, 27 Nov 2026 17:30:45 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "x-srv-trace",
+							"value": "v=1;t=17fa13de68da3441"
+						},
+						{
+							"key": "x-srv-span",
+							"value": "v=1;s=c02a603e56b255e4"
+						},
+						{
+							"key": "access-control-allow-origin",
+							"value": "*"
+						},
+						{
+							"key": "x-ratelimit-limit",
+							"value": "120"
+						},
+						{
+							"key": "x-ratelimit-remaining",
+							"value": "119"
+						},
+						{
+							"key": "x-ratelimit-reset",
+							"value": "1795797433"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"f3-HBiIyJWUHUWX/oPT7Emp7x0Nxms\""
+						},
+						{
+							"key": "vary",
+							"value": "Accept-Encoding"
+						},
+						{
+							"key": "cf-cache-status",
+							"value": "DYNAMIC"
+						},
+						{
+							"key": "Server",
+							"value": "cloudflare"
+						},
+						{
+							"key": "set-cookie",
+							"value": "__cf_bm=RwvE6BCSO1sKOPUYEGVDATBH_OUkFly9NiTWUExGa44-1795800644.8614948-1.0.1.1-3IyFP4McurLy6m4cCRZYtTEwU67WHS2hiKsrEWLW5yOceqruYskwe2wgierDyAPSuVgrHTWnxT5XwiI98byQ2x6_WwdOW4p63Zrd3.jukFuYvjbynz_XoABWlv02rdNA; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pstmn.io; Expires=Fri, 27 Nov 2026 18:00:45 GMT"
+						},
+						{
+							"key": "Content-Encoding",
+							"value": "gzip"
+						},
+						{
+							"key": "CF-RAY",
+							"value": "a612dcce69df84d9-HKG"
+						}
+					],
+					"cookie": [
+						{
+							"expires": "Invalid Date",
+							"domain": "",
+							"path": ""
+						}
+					],
+					"body": "{\n    \"transaction_id\": \"TXN_001\",\n    \"status\": \"SUCCESS\",\n    \"amount\": 500000,\n    \"fee\": 0,\n    \"timestamp\": \"2026-12-01T10:49:07Z\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Truy vấn lịch sử giao dịch",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fromAccount\": \"19034567890011\",\n    \"toAccount\": \"0011001234567\",\n    \"amount\": 200000,\n    \"remark\": \"Chuyen tien\"\n}"
+				},
+				"url": {
+					"raw": "{{url}}/api/v1/transactions?accountId=19035678901234",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"transactions"
+					],
+					"query": [
+						{
+							"key": "accountId",
+							"value": "19035678901234"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "api/v1/transactions?accountId=19034567890011",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/api/v1/transactions?accountId=19035678901234",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"transactions"
+							],
+							"query": [
+								{
+									"key": "accountId",
+									"value": "19035678901234"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Fri, 27 Nov 2026 17:32:05 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "x-srv-trace",
+							"value": "v=1;t=91d13ad55a9a5b8f"
+						},
+						{
+							"key": "x-srv-span",
+							"value": "v=1;s=3a207f471fa24733"
+						},
+						{
+							"key": "access-control-allow-origin",
+							"value": "*"
+						},
+						{
+							"key": "x-ratelimit-limit",
+							"value": "120"
+						},
+						{
+							"key": "x-ratelimit-remaining",
+							"value": "118"
+						},
+						{
+							"key": "x-ratelimit-reset",
+							"value": "1795800738"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"f3-HBiIyJWUHUWX/oPT7Emp7x0Nxms\""
+						},
+						{
+							"key": "vary",
+							"value": "Accept-Encoding"
+						},
+						{
+							"key": "set-cookie",
+							"value": "__cf_bm=PBoEGx2JXYQp150XoZvUU8LdoCIIIh_Ho46_bUWNSfk-1795800724.3944817-1.0.1.1-WOYKlCJGw1OEK1Nhubqre_TywGkIldXvWjaq40yja1bY41uy0fo5n.FqpgflzTH2ZC5Jfhb9I1wWCWpokRG2X.CFIsApBrXMz8MiiY6DtzDjiJVCvjxOuXxdwjdUHQ0S; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pstmn.io; Expires=Fri, 27 Nov 2026 18:02:05 GMT"
+						},
+						{
+							"key": "cf-cache-status",
+							"value": "DYNAMIC"
+						},
+						{
+							"key": "Content-Encoding",
+							"value": "gzip"
+						},
+						{
+							"key": "Server",
+							"value": "cloudflare"
+						},
+						{
+							"key": "CF-RAY",
+							"value": "a612debf7ce384d9-HKG"
+						}
+					],
+					"cookie": [
+						{
+							"expires": "Invalid Date",
+							"domain": "",
+							"path": ""
+						}
+					],
+					"body": "{\n    \"account_number\": \"19035678901234\",\n    \"transactions\": [\n        {\n            \"transaction_id\": \"TXN_001\",\n            \"to_account\": \"9876543210\",\n            \"amount\": 500000,\n            \"status\": \"SUCCESS\"\n        },\n        {\n            \"transaction_id\": \"TXN_003\",\n            \"to_account\": \"1122334455\",\n            \"amount\": 200000,\n            \"status\": \"FAILED\"\n        }\n    ]\n}"
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "url",
+			"value": "https://b2421e2c-91e6-452f-81e6-be5d8d4d515c.mock.pstmn.io"
+		}
+	]
+}
